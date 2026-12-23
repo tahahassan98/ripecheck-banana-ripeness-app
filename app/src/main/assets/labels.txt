@@ -1,0 +1,4 @@
+Unripe
+Half_Ripe
+Ripe
+Overripe
